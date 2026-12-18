@@ -1,0 +1,5 @@
+# Hugging Face dataset JoeYing/ReTool-SFT, revision 74943ce52f389f16926702302fcff6255875cbb2, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2461	-	not-copied	-	https://huggingface.co/datasets/JoeYing/ReTool-SFT/resolve/74943ce52f389f16926702302fcff6255875cbb2/.gitattributes
+README.md	1283	6d787c28fb2421cc7a2dd4c2e8b3b151db7e34d8a4502ad861441b9d47d3feab	size+hf-git-blob-sha1-verified	ReTool-SFT	https://huggingface.co/datasets/JoeYing/ReTool-SFT/resolve/74943ce52f389f16926702302fcff6255875cbb2/README.md
+train_2000.parquet	5093217	152dd6fa574d1a095064e89230b550521c9fa6b00b22e816f0f6490b0c5ab72a	size+hf-lfs-sha256-verified	ReTool-SFT	https://huggingface.co/datasets/JoeYing/ReTool-SFT/resolve/74943ce52f389f16926702302fcff6255875cbb2/train_2000.parquet
